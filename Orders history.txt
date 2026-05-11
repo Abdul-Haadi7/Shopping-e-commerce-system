@@ -1,0 +1,67 @@
+Customer ID: Haadi.7
+1- Product name: Apple Juice, Product Id: P1, Product price: 50.0
+2- Product name: Chocolate, Product Id: P2, Product price: 100.0
+Total bill: 150.0
+<------------------------------>
+Customer ID: Std01
+1- Product name: Bat, Product Id: P3, Product price: 3000.0
+Sports Type: Cricket, Size: Standard
+2- Product name: Rice, Product Id: P5, Product price: 350.0
+Category: Grains, Weight: 1000.0 grams
+3- Product name: Apple Juice, Product Id: P1, Product price: 50.0
+Total bill: 3230.0 (With student discount)
+<------------------------------>
+Customer ID: Std01
+1- Product name: Mango, Product Id: P6, Product price: 400.0
+Category: Fruits, Weight: 1000.0 grams
+2- Product name: Apple Juice, Product Id: P1, Product price: 50.0
+Total bill: 427.5 (With student discount)
+<------------------------------>
+Customer ID: Mem01
+1- Product name: Bat, Product Id: P3, Product price: 3000.0
+Sports Type: Cricket, Size: Standard
+Total bill: 2700.0 (With member discount)
+<------------------------------>
+Customer ID: itx_User
+1- Product name: Football, Product Id: P4, Product price: 2000.0
+Sports Type: Football, Size: Standard
+2- Product name: Apple Juice, Product Id: P1, Product price: 50.0
+Total bill: 2050.0
+<------------------------------>
+Customer ID: Haadi.7
+1- Product name: Mango, Product Id: P6, Product price: 400.0
+Category: Fruits, Weight: 1000.0 grams
+Total bill: 400.0
+<------------------------------>
+Customer ID: itx_User
+1- Product name: Bat, Product Id: P3, Product price: 3000.0
+Sports Type: Cricket, Size: Standard
+Total bill: 3000.0
+<------------------------------>
+Customer ID: Haadi.7
+1- Product name: Apple Juice, Product Id: P1, Product price: 50.0
+Total bill: 50.0
+<------------------------------>
+Customer ID: Haadi.7
+1- Product name: Apple Juice, Product Id: P1, Product price: 50.0
+2- Product name: Bat, Product Id: P3, Product price: 3000.0
+Sports Type: Cricket, Size: Standard
+Total bill: 3050.0
+<------------------------------>
+Customer ID: Haadi.07
+1- Product name: Apple Juice, Product Id: P1, Product price: 50.0
+Total bill: 47.5
+<------------------------------>
+Customer ID: Haadi07
+Total bill: 0.0
+<------------------------------>
+Customer ID: Haadi.07
+1- Product name: Chocolate, Product Id: P2, Product price: 100.0
+Total bill: 95.0
+<------------------------------>
+Customer ID: Haadi.07
+1- Product name: Apple Juice, Product Id: P1, Product price: 50.0
+2- Product name: Bat, Product Id: P3, Product price: 3000.0
+Sports Type: Cricket, Size: Standard
+Total bill: 2897.5
+<------------------------------>
